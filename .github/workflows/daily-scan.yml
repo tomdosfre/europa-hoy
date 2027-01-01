@@ -2,7 +2,7 @@ name: Daily flight scan
 
 on:
   schedule:
-    - cron: "0 11 * * *" # 11:00 UTC = 08:00 in Argentina
+    - cron: "55 8 * * *" # 08:55 UTC = 05:55 in Argentina; off the busy top of the hour
   workflow_dispatch:
 
 permissions:

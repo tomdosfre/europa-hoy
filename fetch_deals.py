@@ -195,6 +195,36 @@ def update_history(history, flights, today):
     return {"days": [days[k] for k in sorted(days) if k >= oldest]}
 
 
+def city_key(flight):
+    # Like with like: the same city, airport and trip length.
+    return "|".join((flight["city"], flight["country"], flight["origin"], flight["duration"]))
+
+
+def track_city_prices(cities, fresh, today):
+    """{date: {city key: lowest price}}, for today and the two days before."""
+    oldest = (today - timedelta(days=2)).isoformat()
+    kept = {d: prices for d, prices in cities.items() if d >= oldest}
+    current = dict(kept.get(today.isoformat(), {}))
+    latest = {}
+    for flight in fresh:
+        key = city_key(flight)
+        latest[key] = min(flight["price_usd"], latest.get(key, flight["price_usd"]))
+    current.update(latest)
+    kept[today.isoformat()] = current
+    return kept
+
+
+def add_price_changes(flights, cities, today):
+    """price_change = USD against yesterday, only on today's cheapest fare per key."""
+    now = cities.get(today.isoformat(), {})
+    before = cities.get((today - timedelta(days=1)).isoformat(), {})
+    for flight in flights:
+        key = city_key(flight)
+        comparable = (flight.get("seen_on") == today.isoformat() and key in before
+                      and flight["price_usd"] == now.get(key))
+        flight["price_change"] = flight["price_usd"] - before[key] if comparable else None
+
+
 def assign_badges(flights, history, today):
     previous = [d["min_usd"] for d in history.get("days", []) if d["date"] < today.isoformat()]
     prices = sorted(f["price_usd"] for f in flights)
@@ -320,7 +350,10 @@ def main():
         log(f"::warning::Failed searches: {', '.join(failed)}")
 
     flights = dedupe_and_sort(fresh + carried)
-    history = update_history(load_json(HISTORY_PATH, {}), fresh, today)
+    old_history = load_json(HISTORY_PATH, {})
+    history = update_history(old_history, fresh, today)
+    history["cities"] = track_city_prices(old_history.get("cities", {}), fresh, today)
+    add_price_changes(flights, history["cities"], today)
     assign_badges(flights, history, today)
 
     copy = gemini_copy(gemini_key, spotlight_candidates(flights), today) if gemini_key else None
