@@ -1,31 +1,31 @@
 {
- "updated_at": "2027-01-01T14:11:06-03:00",
+ "updated_at": "2027-01-01T14:16:16-03:00",
  "model": "gemini-helium",
- "greeting": "¡Buenos días y muy feliz año nuevo! Te preparé lindas ideas para pasear por Europa.",
+ "greeting": "¡Buen día y feliz año nuevo! Arrancamos este 2027 mirando lindas escapadas europeas para vos.",
  "spotlight": {
   "flight_id": "EZE-m-0h3tv-2027-05-27-2027-06-09-2w",
-  "pitch": "En mayo, Valencia te recibe con un clima templado y soleado, ideal para caminar sin el calor fuerte del verano. Date el gusto de probar una horchata bien fresca con fartons en alguna terraza tranquila. Si buscás un rincón sereno, acercate a los Jardines de Monforte, un espacio neoclásico precioso y poco concurrido."
+  "pitch": "En mayo Valencia disfruta de un clima templado y soleado, con tardes largas que invitan a caminar sin apuro junto al mar. Es ideal para probar una auténtica paella valenciana o una horchata bien fría con fartons. Te recomiendo pasear por el barrio de El Cabanyal, con sus viejas casas de azulejos y ambiente marinero."
  },
  "pitches": {
-  "EZE-m-0h3tv-2027-05-27-2027-06-09-2w": "En mayo, Valencia te recibe con un clima templado y soleado, ideal para caminar sin el calor fuerte del verano. Date el gusto de probar una horchata bien fresca con fartons en alguna terraza tranquila. Si buscás un rincón sereno, acercate a los Jardines de Monforte, un espacio neoclásico precioso y poco concurrido.",
-  "EZE-m-056_y-2027-03-07-2027-03-16-1w": "Marzo en Madrid combina mañanas frescas con tardes de sol muy agradables, cuando la ciudad empieza a desperezarse hacia la primavera. Es el momento perfecto para sentarte a disfrutar un buen cocido madrileño bien caliente. Después podés pasear sin apuro por la Plaza de Olavide, un rincón con alma de barrio en Chamberí.",
-  "EZE-m-056_y-2027-03-01-2027-03-14-2w": "Durante marzo, el ambiente madrileño es luminoso y tranquilo, ideal para recorrer sus calles con un abrigo liviano. No te pierdas una buena tortilla española bien jugosa acompañada de un café o una copa. Para una caminata inolvidable, visitá la Quinta de los Molinos, un parque encantador donde en esta época suelen florecer los almendros.",
-  "EZE-m-01f62-2027-02-27-2027-03-13-2w": "En febrero, Barcelona tiene un invierno suave junto al mar y mucha menos gente que en temporada alta. Es justo la época de los calçots con salsa romesco, una comida típica riquísima para disfrutar al mediodía. Te recomiendo conocer el Parc del Laberint d'Horta, el jardín más antiguo de la ciudad y un remanso de paz.",
-  "EZE-m-0h3tv-2027-05-27-2027-06-02-1w": "Valencia en mayo regala días largos, brisa marina agradable y un ambiente relajado antes de la llegada del verano. Tenés que sentarte frente al mar a saborear una auténtica paella valenciana hecha en el momento. Para ver otra cara de la ciudad, date una vuelta por El Cabanyal, un antiguo barrio marinero lleno de casas con azulejos coloridos.",
-  "EZE-m-01f62-2027-04-26-2027-05-04-1w": "En abril, la primavera viste a Barcelona de verde y el clima es justo para pasear todo el día con comodidad. Aprovechá para probar una crema catalana bien casera después de un almuerzo tranquilo. Si querés alejarte del bullicio, buscá la Plaça de Sant Felip Neri, un rincón escondido y silencioso en pleno Barrio Gótico.",
-  "EZE-m-0947l-2027-04-22-2027-05-05-2w": "Milán en abril disfruta de temperaturas suaves, parques florecidos y una vida muy agradable en sus cafés al aire libre. Un clásico que no falla es pedir un cremoso risotto alla milanese con azafrán. Para llevarte una postal distinta, date una vuelta por el Vicolo dei Lavandai, un callejón histórico y súper pintoresco en la zona de los canales.",
-  "AEP-m-04llb-2027-03-08-2027-03-22-2w": "En marzo, Lisboa te espera con días luminosos, brisa templada y miradores mucho más tranquilos que en los meses cálidos. Disfrutá de unos pastéis de nata recién horneados y tibios mientras mirás pasar el día. Un rincón muy lindo para descansar las piernas es el Jardim da Estrela, un parque sereno y arbolado con su quiosco de música.",
-  "AEP-m-04llb-2027-03-11-2027-03-18-1w": "Lisboa en marzo tiene un aire sereno y fresco que invita a recorrerla a paso lento entre tranvías y adoquines. Sentate en una tasca tradicional a probar un buen bacalhau à brás, uno de los platos más queridos de Portugal. Para conocer su costado más auténtico y calmo, paseá por el barrio de Madragoa.",
-  "AEP-m-056_y-2027-02-25-2027-03-10-2w": "En febrero, Madrid suele tener frío seco pero mucho sol, ideal para entrar en calor en cafés históricos y caminar sin multitudes. Date el gusto clásico de un chocolate bien espeso con churros crocantes a media tarde. Cuando quieras un respiro silencioso, entrá al Jardín del Príncipe de Anglona, un pequeño tesoro escondido en el barrio de La Latina.",
-  "AEP-m-05qtj-2027-05-20-2027-06-02-2w": "Mayo en París es un sueño: los días se alargan, el clima es suave y los parques rebosan de flores. Es una época linda para darte un gusto con un buen confit de canard en un bistró de barrio. Si te gustan los lugares con historia y poca gente, pasá por las Arènes de Lutèce, un antiguo anfiteatro romano escondido en el Barrio Latino.",
-  "AEP-m-05qtj-2027-05-27-2027-06-02-1w": "En mayo, el ambiente parisino junto al Sena es puro disfrute, con tardes tibias y mesitas afuera en cada esquina. No dejes de probar una tarte Tatin tibia de manzana, un clásico irresistible de la pastelería francesa. Para salir del recorrido habitual, caminá por el barrio de Butte-aux-Cailles, que conserva un encantador aire de pueblito.",
-  "EZE-m-01b85-2027-06-07-2027-06-16-1w": "Burdeos en junio ofrece el comienzo del verano, con días cálidos, mucha luz y un ritmo sereno a orillas del río Garona. Acompañá el café de la tarde con unos canelés, unos dulcecitos caramelizados típicos de la región que son una delicia. Para pasear tranquilo, elegí el barrio de Chartrons, lleno de tiendas de antigüedades y rincones con encanto.",
-  "AEP-m-04jpl-2027-04-22-2027-05-07-2w": "En abril, Londres florece con la primavera: el clima es fresco y puede caer alguna lluvia pasajera, pero los parques se llenan de color. Es un planazo refugiarte a almorzar un auténtico fish and chips bien crocante. Para una caminata distinta y muy tranquila, acercate a Little Venice, una zona de canales serenos con barquitos pintorescos.",
-  "AEP-m-04jpl-2027-04-29-2027-05-07-1w": "Abril trae días cada vez más largos en Londres y un clima amable para pasear con un buen piloto liviano y disfrutar sus plazas. Aprovechá para regalarte un tradicional té de la tarde con scones tibios, crema y mermelada. Si buscás aire de pueblo dentro de la ciudad, visitá Hampstead Village y sus callejuelas empedradas.",
-  "EZE-m-0491y-2027-02-11-2027-02-17-1w": "Cracovia en febrero vive un invierno bien frío y acogedor, a veces con nieve que le da un aire de cuento a su centro histórico. Nada mejor para entibiar el cuerpo que un plato de pierogi calentitos, esas empanaditas polacas tan sabrosas. Date una vuelta por el barrio de Kazimierz, lleno de historia, galerías y cafés cálidos.",
-  "EZE-m-02gtbh-2027-06-28-2027-07-13-2w": "En junio, Mykonos brilla bajo el sol del verano griego, con calor seco que la brisa del mar Egeo vuelve muy agradable. Disfrutá de una buena ensalada griega con queso feta bien fresco, tomates maduros y aceite de oliva. Para conocer la isla más tranquila y auténtica, escapate al pueblo de Ano Mera y su antigua plaza junto al monasterio.",
-  "EZE-m-0491y-2027-01-07-2027-01-20-2w": "Enero en Cracovia es pleno invierno, con calles serenas, poco turismo y el encanto especial de su arquitectura cubierta de frío o nieve. Te va a venir bárbaro probar un plato de żurek, una sopa tradicional bien reconfortante y sabrosa. Al otro lado del río Vístula te espera el barrio de Podgórze, tranquilo y muy rico en historia.",
-  "EZE-m-0b1mf-2027-01-07-2027-01-13-1w": "Salzburgo en enero regala postales alpinas nevadas y un ambiente sumamente calmo, perfecto para disfrutar a ritmo relajado con buen abrigo. Date el placer de entrar a un café histórico a saborear un apfelstrudel tibio de manzana con salsa de vainilla. Después podés recorrer la Steingasse, una callecita antigua, estrecha y tranquila junto al río."
+  "EZE-m-0h3tv-2027-05-27-2027-06-09-2w": "En mayo Valencia disfruta de un clima templado y soleado, con tardes largas que invitan a caminar sin apuro junto al mar. Es ideal para probar una auténtica paella valenciana o una horchata bien fría con fartons. Te recomiendo pasear por el barrio de El Cabanyal, con sus viejas casas de azulejos y ambiente marinero.",
+  "EZE-m-056_y-2027-03-07-2027-03-16-1w": "Marzo en Madrid trae aire fresco y soles lindos que ya empiezan a llenar las plazas y veredas de charla. Nada mejor que reconfortarse con un buen cocido madrileño en alguna taberna clásica. Para un respiro tranquilo, buscá el Jardín del Príncipe de Anglona en La Latina, un rincón pequeñito y encantador.",
+  "EZE-m-056_y-2027-03-01-2027-03-14-2w": "En marzo Madrid empieza a despedir el invierno, con días luminosos y un ritmo muy sereno para recorrer sus calles. Date el gusto de almorzar una buena tortilla de patatas o unos churros con chocolate caliente a media tarde. Si querés sorprenderte, acercate a la Quinta de los Molinos, un parque precioso que suele lucir sus almendros en flor.",
+  "EZE-m-01f62-2027-02-27-2027-03-13-2w": "Febrero le sienta muy bien a Barcelona, con un invierno suave junto al mar y mucha tranquilidad para caminar sin multitudes. Es la época justa para probar los tradicionales calçots asados con salsa romesco. En pleno Barrio Gótico, asomate a la escondida plaza de Sant Felip Neri, un rincón silencioso lleno de historia.",
+  "EZE-m-0h3tv-2027-05-27-2027-06-02-1w": "Con un calorcito amable y la brisa del Mediterráneo, mayo es un mes precioso para disfrutar la vida tranquila de Valencia. No te vayas sin probar una fideuà recién hecha o unas tapas de esgarraet. Cuando busques sombra y calma, date una vuelta por el Jardín de Monforte, un oasis de fuentes y estatuas casi secreto.",
+  "EZE-m-01f62-2027-04-26-2027-05-04-1w": "Abril regala en Barcelona una primavera plena, con temperaturas suaves y calles llenas de vida que se caminan con muchísimo placer. Un clásico infaltable es el pa amb tomàquet acompañado de buenos quesos o una crema catalana de postre. Alejate un poquito del centro y visitá el Parque del Laberinto de Horta, un jardín histórico sereno y precioso.",
+  "EZE-m-0947l-2027-04-22-2027-05-05-2w": "En abril Milán florece con parques verdes y tardes templadas ideales para sentarse a tomar un cafecito y mirar pasar la gente. Aprovechá para saborear un cremoso risotto a la milanesa con azafrán. No te pierdas la iglesia de San Maurizio al Monastero Maggiore, una joya discreta por fuera que esconde frescos increíbles.",
+  "AEP-m-04llb-2027-03-08-2027-03-22-2w": "Marzo en Lisboa tiene esa luz atlántica inolvidable y un aire fresco muy cómodo para pasear por sus cuestas y miradores. Disfrutá un rico bacalhau à brás acompañado de un buen café con pastéis de nata tibios. Si querés un rincón tranquilo y distinto, visitá la Estufa Fría, un antiguo invernadero lleno de verde y pasarelas serenas.",
+  "AEP-m-04llb-2027-03-11-2027-03-18-1w": "Al llegar marzo, Lisboa combina tardes templadas junto al río Tajo con un ambiente sosegado y muy hospitalario. Para la cena, nada más reconfortante que un tazón de caldo verde bien casero con pan de maíz. Buscá el Jardín del Torel, una terraza tranquila con lindas vistas de la ciudad que suele pasar desapercibida.",
+  "AEP-m-056_y-2027-02-25-2027-03-10-2w": "En febrero Madrid suele regalar un frío seco bajo un cielo azul brillante, perfecto para alternar caminatas con paradas en cafés calefaccionados. Date un gusto con una tradicional sopa castellana o unas ricas gambas al ajillo al mediodía. Te va a encantar la Ermita de San Antonio de la Florida, un pequeño templo poco concurrido con techos pintados por Goya.",
+  "AEP-m-05qtj-2027-05-20-2027-06-02-2w": "Mayo en París es puro encanto, con jardines en flor, brisa tibia y atardeceres largos junto al Sena. Disfrutá sin apuro un buen boeuf bourguignon en un bistró de barrio o un croissant tibio por la mañana. Cerca del Barrio Latino se esconden las Arènes de Lutèce, un antiguo anfiteatro romano convertido en placita tranquila.",
+  "AEP-m-05qtj-2027-05-27-2027-06-02-1w": "Hacia el cierre de la primavera, París disfruta temperaturas muy amables y un ambiente alegre pero todavía sereno antes del verano. Animate a probar un clásico confit de canard o unas crêpes caseras en alguna mesa al sol. Para sentir el alma de pueblo dentro de la ciudad, paseá por el barrio de Butte-aux-Cailles, lleno de callecitas tranquilas y casitas bajas.",
+  "EZE-m-01b85-2027-06-07-2027-06-16-1w": "Junio ilumina Burdeos con un verano suave y soleado, ideal para caminar despacio a orillas del río Garona y disfrutar sus terrazas. No te pierdas los famosos canelés acaramelados con el café ni una tabla de quesos con vinos locales. Te recomiendo perderte en el barrio de Chartrons, una zona tranquila de anticuarios y viejas bodegas.",
+  "AEP-m-04jpl-2027-04-22-2027-05-07-2w": "Abril viste a Londres de primavera, con sus grandes parques llenos de flores y alguna llovizna pasajera que le da un encanto especial. Es el momento perfecto para sentarse en un pub tradicional a comer un pastel de carne casero o disfrutar el té con scones. Date una vuelta por Little Venice, un rinconcito apacible junto a los canales lleno de barquitos coloridos.",
+  "AEP-m-04jpl-2027-04-29-2027-05-07-1w": "En pleno abril Londres se vuelve muy agradable para caminar, con días más largos y el fresquito justo para llevar un buen abrigo liviano. Date el gusto de probar un clásico Sunday roast o unos buenos fish and chips calentitos. Entre los edificios del centro se esconde St Dunstan in the East, las ruinas de una iglesia transformadas en un jardín de cuento.",
+  "EZE-m-0491y-2027-02-11-2027-02-17-1w": "Febrero en Cracovia es pleno invierno europeo, con aire helado, posibles nevadas y cafés muy acogedores donde refugiarse. Nada más rico para templar el cuerpo que unos pierogi caseros o un plato bien caliente de sopa żurek. Disfrutá la calma del histórico barrio de Kazimierz, con sus callecitas de piedra, sinagogas y cafeterías tranquilas.",
+  "EZE-m-02gtbh-2027-06-28-2027-07-13-2w": "Junio llega a Mykonos con sol radiante, aguas cristalinas y una brisa marina fresca que hace muy agradable el calor del verano. Aprovechá para saborear una ensalada griega con buen aceite de oliva, una moussaka casera o pescado fresco junto al mar. Para escapar del bullicio de la costa, acercate al pueblo de Ano Mera, en el corazón de la isla, con su plaza serena y su monasterio tradicional.",
+  "EZE-m-0491y-2027-01-07-2027-01-20-2w": "Enero envuelve a Cracovia en una postal invernal de frío nítido y callecitas iluminadas que invitan a caminar bien abrigado y sin apuro. Es la temporada ideal para probar un guiso bigos bien calentito o el queso ahumado oscypek con mermelada de arándanos. Cruzá el río Vístula para conocer Podgórze, un barrio auténtico y tranquilo lejos del recorrido más turístico.",
+  "EZE-m-0b1mf-2027-01-07-2027-01-13-1w": "En enero Salzburgo parece salida de un cuento invernal, con las montañas nevadas de fondo, aire alpino puro y una calma encantadora. Premiate con un clásico strudel de manzana tibio acompañado de un buen café vienés o una milanesa vienesa recién hecha. Al otro lado del río te espera la calle Steingasse, un pasaje histórico precioso y silencioso que pocos turistas caminan."
  },
  "failed_searches": [],
  "flights": [
@@ -47,6 +47,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA1LTI3agcIARIDRVpFGhUSCjIwMjctMDYtMDlyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoM3R2",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "✨ Muy buen precio"
   },
   {
@@ -67,6 +68,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA3agcIARIDRVpFGhUSCjIwMjctMDMtMTZyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1Nl95",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "✨ Muy buen precio"
   },
   {
@@ -87,6 +89,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTAxagcIARIDRVpFGhUSCjIwMjctMDMtMTRyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1Nl95",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "✨ Muy buen precio"
   },
   {
@@ -107,6 +110,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTI3agcIARIDRVpFGhUSCjIwMjctMDMtMTNyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxZjYy",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "✨ Muy buen precio"
   },
   {
@@ -127,6 +131,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA1LTI3agcIARIDRVpFGhUSCjIwMjctMDYtMDJyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoM3R2",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "✨ Muy buen precio"
   },
   {
@@ -147,6 +152,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTI2agcIARIDRVpFGhUSCjIwMjctMDUtMDRyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxZjYy",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "✨ Muy buen precio"
   },
   {
@@ -167,6 +173,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDUtMDVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NDds",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "✨ Muy buen precio"
   },
   {
@@ -187,6 +194,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDQtMjlyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NDds",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "✨ Muy buen precio"
   },
   {
@@ -207,6 +215,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDUtMDVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3X3Bm",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -227,6 +236,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDQtMzByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3X3Bm",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -247,6 +257,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTI2agcIARIDRVpFGhUSCjIwMjctMDUtMDRyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBESoPCAMSCy9nLzEyMzNmMjJu",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -267,6 +278,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTI2agcIARIDRVpFGhUSCjIwMjctMDUtMDVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbW43",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -287,6 +299,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTI2agcIARIDRVpFGhUSCjIwMjctMDUtMDlyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbW43",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -307,6 +320,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDUtMDFyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4OTY2",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -327,6 +341,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDUtMDVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4OTY2",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -347,6 +362,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA4agcIARIDRVpFGhUSCjIwMjctMDMtMTVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0bGxi",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -367,6 +383,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA4agcIARIDRVpFGhUSCjIwMjctMDMtMjFyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0bGxi",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -387,6 +404,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA4agcIARIDQUVQGhUSCjIwMjctMDMtMjJyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0bGxi",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -407,6 +425,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTExagcIARIDQUVQGhUSCjIwMjctMDMtMThyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0bGxi",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -427,6 +446,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTI2agcIARIDRVpFGhUSCjIwMjctMDUtMDNyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBjcDZ3",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -447,6 +467,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA1agcIARIDQUVQGhUSCjIwMjctMDMtMTJyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1Nl95",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -467,6 +488,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDQtMzByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxNTZx",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -487,6 +509,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDUtMDVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxNTZx",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -507,6 +530,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIzagcIARIDRVpFGhUSCjIwMjctMDUtMDFyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2YzYy",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -527,6 +551,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIzagcIARIDRVpFGhUSCjIwMjctMDUtMDZyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2YzYy",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -547,6 +572,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDRVpFGhUSCjIwMjctMDMtMTFyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1cXRq",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -567,6 +593,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTI1agcIARIDQUVQGhUSCjIwMjctMDMtMTByBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1Nl95",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -587,6 +614,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDUtMDFyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0djNx",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -607,6 +635,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA3agcIARIDRVpFGhUSCjIwMjctMDMtMTVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBuMno",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -627,6 +656,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTIyagcIARIDRVpFGhUSCjIwMjctMDMtMDdyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBuMno",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -647,6 +677,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDQtMzByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzAyaDZfNnA",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -667,6 +698,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA1LTI3agcIARIDRVpFGhUSCjIwMjctMDYtMDJyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1cXRq",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -687,6 +719,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA1LTIwagcIARIDQUVQGhUSCjIwMjctMDYtMDJyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1cXRq",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -707,6 +740,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA1LTI3agcIARIDQUVQGhUSCjIwMjctMDYtMDJyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1cXRq",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -727,6 +761,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIzagcIARIDRVpFGhUSCjIwMjctMDQtMjlyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5anEw",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -747,6 +782,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA1LTAzagcIARIDQUVQGhUSCjIwMjctMDUtMTFyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbW43",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -767,6 +803,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA1LTAzagcIARIDQUVQGhUSCjIwMjctMDUtMThyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBwbW43",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -787,6 +824,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDQtMjhyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -807,6 +845,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDUtMDVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -827,6 +866,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA3agcIARIDRVpFGhUSCjIwMjctMDMtMTVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBrM3A",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -847,6 +887,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDQtMzByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmaHA5",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -867,6 +908,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTI4agcIARIDQUVQGhUSCjIwMjctMDQtMDNyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBrM3A",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -887,6 +929,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTI4agcIARIDQUVQGhUSCjIwMjctMDQtMTJyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBrM3A",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -907,6 +950,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDRVpFGhUSCjIwMjctMDUtMDVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5anEw",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -927,6 +971,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIzagcIARIDRVpFGhUSCjIwMjctMDUtMDdyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDSoLCAMSBy9tLzBrM3A",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -947,6 +992,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA0agcIARIDQUVQGhUSCjIwMjctMDMtMTJyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxZjYy",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -967,6 +1013,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTI5agcIARIDRVpFGhUSCjIwMjctMDUtMDhyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxbGZ5",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -987,6 +1034,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTE4agcIARIDRVpFGhUSCjIwMjctMDQtMjdyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyY2Z0",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1007,6 +1055,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA2LTA3agcIARIDRVpFGhUSCjIwMjctMDYtMTZyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxYjg1",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1027,6 +1076,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA0agcIARIDQUVQGhUSCjIwMjctMDMtMTdyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NDds",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1047,6 +1097,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTExagcIARIDQUVQGhUSCjIwMjctMDMtMThyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NDds",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1067,6 +1118,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTI2agcIARIDRVpFGhUSCjIwMjctMDUtMTJyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAyY2Z0",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1087,6 +1139,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTIyagcIARIDQUVQGhUSCjIwMjctMDUtMDdyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1107,6 +1160,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTI5agcIARIDQUVQGhUSCjIwMjctMDUtMDdyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1127,6 +1181,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTE1agcIARIDRVpFGhUSCjIwMjctMDMtMzFyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxbGZ5",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1147,6 +1202,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA0LTA4agcIARIDQUVQGhUSCjIwMjctMDQtMjFyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxZjYy",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1167,6 +1223,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA0agcIARIDQUVQGhUSCjIwMjctMDMtMThyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2YzYy",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1187,6 +1244,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTExagcIARIDQUVQGhUSCjIwMjctMDMtMThyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2YzYy",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1207,6 +1265,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA1agcIARIDRVpFGhUSCjIwMjctMDMtMjByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxOGJ2bA",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1227,6 +1286,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA4agcIARIDRVpFGhUSCjIwMjctMDMtMTVyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAza2hu",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1247,6 +1307,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA1LTI3agcIARIDRVpFGhUSCjIwMjctMDYtMDJyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAybTc3",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1267,6 +1328,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA1agcIARIDRVpFGhUSCjIwMjctMDMtMTNyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAxOGJ2bA",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1287,6 +1349,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA4agcIARIDQUVQGhUSCjIwMjctMDMtMTRyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4OTY2",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1307,6 +1370,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA4agcIARIDQUVQGhUSCjIwMjctMDMtMjJyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA4OTY2",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1327,6 +1391,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTExagcIARIDRVpFGhUSCjIwMjctMDItMTdyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0OTF5",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1347,6 +1412,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTE1agcIARIDRVpFGhUSCjIwMjctMDItMjJyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5NXdf",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1367,6 +1433,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAyLTExagcIARIDRVpFGhUSCjIwMjctMDItMTdyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2bXhz",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1387,6 +1454,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTA0agcIARIDRVpFGhUSCjIwMjctMDMtMTJyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA1bDY0",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1407,6 +1475,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA2LTI0agcIARIDRVpFGhUSCjIwMjctMDctMDJyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA3MHQ5",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1427,6 +1496,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA2LTI4agcIARIDRVpFGhUSCjIwMjctMDctMTNyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyZ3RiaA",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1447,6 +1517,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTA2LTIxagcIARIDRVpFGhUSCjIwMjctMDYtMzByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAyZ3RiaA",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1467,6 +1538,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTI5agcIARIDQUVQGhUSCjIwMjctMDQtMDVyBwgBEgNBRVBAAUgBcAGCAQsI____________AZgBAbIBECoOCAMSCi9tLzAyaDZfNnA",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1487,6 +1559,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTI5agcIARIDRVpFGhUSCjIwMjctMDQtMDRyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAydHlnMA",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1507,6 +1580,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAzLTI5agcIARIDRVpFGhUSCjIwMjctMDQtMTFyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDyoNCAMSCS9tLzAydHlnMA",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1527,6 +1601,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDRVpFGhUSCjIwMjctMDEtMjByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0OTF5",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1547,6 +1622,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDRVpFGhUSCjIwMjctMDEtMTNyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBiMW1m",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1567,6 +1643,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDRVpFGhUSCjIwMjctMDEtMjByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBiMW1m",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1587,6 +1664,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDRVpFGhUSCjIwMjctMDEtMjByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoeXh2",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1607,6 +1685,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDRVpFGhUSCjIwMjctMDEtMTNyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoeXh2",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1627,6 +1706,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDRVpFGhUSCjIwMjctMDEtMjByBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxbDYz",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   },
   {
@@ -1647,6 +1727,7 @@
    "link": "https://www.google.com/travel/explore?hl=es&gl=ar&curr=USD&tfs=CBwQAxoVEgoyMDI3LTAxLTA3agcIARIDRVpFGhUSCjIwMjctMDEtMTNyBwgBEgNFWkVAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzAxbDYz",
    "link_kind": "serpapi",
    "seen_on": "2027-01-01",
+   "price_change": null,
    "badge": "Precio normal"
   }
  ]
