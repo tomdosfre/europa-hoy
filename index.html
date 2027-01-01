@@ -23,7 +23,7 @@
   html { font-size: 112.5%; -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.45;
          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 34rem; margin: 0 auto;
+  main { max-width: 34rem; margin: 0 auto; padding: 1rem 1rem 3rem;
          padding: calc(1rem + env(safe-area-inset-top)) 1rem calc(3rem + env(safe-area-inset-bottom)); }
   h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--navy);
                line-height: 1.2; margin: 0; }
@@ -93,6 +93,9 @@
   .bars span { font-size: .7rem; font-weight: 600; padding-top: .2rem; }
   .detail { font-weight: 700; min-height: 1.5em; margin-top: .6rem; }
   footer { margin-top: 2rem; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
+  .nav { display: flex; gap: .5rem; }
+  .nav button { flex: 1; background: #fff; color: var(--navy); border-color: var(--line); }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -127,7 +130,8 @@
     </div>
   </section>
 
-  <div id="results" aria-live="polite"></div>
+  <p class="sr" id="count" role="status"></p>
+  <div id="results"></div>
 
   <section id="trend" hidden>
     <h2>Cómo vienen los precios</h2>
@@ -135,6 +139,7 @@
       <p id="trend-summary"></p>
       <div class="bars" id="bars"></div>
       <p class="detail" id="bar-detail" aria-live="polite"></p>
+      <div class="nav"><button type="button" id="prev">◀ Día anterior</button><button type="button" id="next">Día siguiente ▶</button></div>
       <p class="muted">El vuelo más barato de cada día, por persona. Tocá una barra para ver el detalle.</p>
     </div>
   </section>
@@ -309,6 +314,13 @@
     return list;
   }
 
+  // A fare kept from an earlier day (that search failed or came back empty).
+  function seenNote(f, box) {
+    if (f.seen_on && f.seen_on < data.updated_at.slice(0, 10)) {
+      box.appendChild(el("p", "", "⚠️ Precio visto el " + day(f.seen_on) + ". Confirmalo antes de comprar."));
+    }
+  }
+
   function actions(f, box) {
     var n = applied.passengers;
     var link = googleUrl(f.link);
@@ -344,6 +356,7 @@
     body.appendChild(el("p", "", pitch ||
       "Es lo más barato que hay hoy con tu búsqueda: " + stopsLabel(f.stops).toLowerCase() + " hasta " + f.city + "."));
     body.appendChild(facts(f));
+    seenNote(f, body);
     actions(f, body);
     card.appendChild(body);
     return card;
@@ -363,6 +376,7 @@
     body.appendChild(badge(f));
     priceBlock(f, body);
     body.appendChild(facts(f));
+    seenNote(f, body);
     actions(f, body);
     card.appendChild(body);
     return card;
@@ -394,6 +408,7 @@
     out.textContent = "";
     if (!data) return;
     var list = matches();
+    $("count").textContent = list.length === 1 ? "1 vuelo" : list.length + " vuelos";
     if (!list.length) { out.appendChild(emptyState()); return; }
     out.appendChild(spotlight(list[0]));
     var rest = list.slice(1);
@@ -405,8 +420,11 @@
       more.type = "button";
       more.addEventListener("click", function () {
         var y = window.scrollY;
+        var next = shown + 1;
         shown += PAGE;
         renderResults();
+        var card = out.querySelectorAll("article")[next];
+        if (card) { card.tabIndex = -1; card.focus({ preventScroll: true }); }
         window.scrollTo(0, y);
       });
       out.appendChild(more);
@@ -456,6 +474,13 @@
       bars.appendChild(b);
       if (d === last) pick();
     });
+    function move(delta) {
+      var all = Array.prototype.slice.call(bars.children);
+      var at = all.findIndex(function (c) { return c.getAttribute("aria-pressed") === "true"; });
+      if (all[at + delta]) all[at + delta].click();
+    }
+    $("prev").onclick = function () { move(-1); };
+    $("next").onclick = function () { move(1); };
   }
 
   // ---------- start ----------
@@ -483,7 +508,7 @@
 
   function refresh() {
     getJSON("./deals.json").then(function (d) {
-      if (data && data.updated_at === d.updated_at) { renderHeader(); return; }
+      if (data && data.updated_at === d.updated_at) { renderHeader(); renderResults(); return; }
       data = d;
       renderHeader();
       renderFilters();

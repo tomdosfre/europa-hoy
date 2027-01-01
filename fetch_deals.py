@@ -306,11 +306,12 @@ def main():
     fresh, carried, failed = [], [], []
     for origin, travel_duration, bucket in SEARCHES:
         destinations = search_explore(serpapi_key, origin, travel_duration)
+        found = [] if destinations is None else parse_destinations(destinations, origin, bucket, today)
+        fresh += found
         if destinations is None:
             failed.append(f"{origin}-{bucket}")
+        if not found:  # failed or empty: keep recent fares instead of losing the bucket
             carried += carried_over(previous, origin, bucket, today)
-        else:
-            fresh += parse_destinations(destinations, origin, bucket, today)
 
     if not fresh:
         log("::error::No usable flights today; keeping the previous deals.json")
