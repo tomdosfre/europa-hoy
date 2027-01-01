@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Europa Hoy</title>
+<meta name="description" content="Precios de vuelos de Buenos Aires a Europa, actualizados cada mañana.">
+<meta name="theme-color" content="#1B365D">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Europa Hoy">
+<meta name="application-name" content="Europa Hoy">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADsklEQVR42u3dsW3cQBAF0OnDfbgQ5U5ViDI34BJchxNHbsaJodQEDrAPEiHdUUtyduYBP1AgCRLxbv9yTxrGp89fRFYTLoHAIXAIHAKHwCFwCBwCh8AhcIjAIXAIHAKHwCFwCBwCh8AhcIjAIXAIHAKHwCFwCByz5OHxaYnrAMeKjOc/v5fwAcfL/Pj564Jj+cDVgGNFBh9wrBfKdZQLHOsy+IBjpVCUCxzvy+CjNY43CkW5tMZxo4zmPkKhvJu25RJk8AHH/9wr4xI44IADDjjggAOOO/L12/dtOJYvhAMOOOCAAw444IADDjjggAMOOOCY/wSs5zkYHHDAAQcccMABBxxwwAEHHHDAUfEErOc5GBxwwAEHHHDAAQcccMABBxxwwFH0BKzhORgccMABBxxwwLElG2a2NJ/iEm5S3LY0xfHw+DRkwVhdQsoPkgs9omV64RjeIz1bJvSIlmmB4xQWhVsm9IiWKYvjrB7p0DKhR7RMNRypeqRqy4Qe0TJFcEzHYuqWCT2iZSbGMWOP1GiZ0CNaZj4cdz1pa95kXkJCj2iZaXCU2XgW2KiGHtEyqXF065FZWib0iJbJiEOPJG+Z0CNaJhEOPTJLy4Qe0TIn49AjM7ZM6BEtcw4OPTJ1y0SHHll+kstLbch/2S/fKtWvth+RKNwj/0zsNIIhj5KdWibq9chrE3vP50iiZPgSMhhHThOHDW85XQkcL1fU218xh00TXD7zlG6F424Tx+O47tkjlbTGsc3EiTgOVtIRxwdNZMBxjJIuOC4bzLE78FQTjC9Kxm5gi+O45aajBo49bnNq4tjVRH4co5SUwnGMiVFndEe+Y75NSQUcl2OAU/66abrxxXcpmRjH8A1mBxx33ebMhyODiQI4blEyDY5UJirheENJdhw5TZTE8VqJmWBwmM8BBxyzTINp9aSVpjg2H5J2ezQkHHDAAQcccMABBxxwwAEHHNOfgzW8UHDAAQcccMABh/dW4Egjo6ePIIOP1jjGTg0p+fDppjh2mifTwUeQwUdHHAeMPKh9ph62n7aovXAcPJirqo+ot8k4ZWRbSR9h+2mLWh9HklHalXwEGXwUx5FtZD0ccMABBxydcVyPJhsy2A+O6XG8PUrkI9Nk4ZgSx4bZtxumycIxE45R8wtvfBwCHNlx7DEg+8blBI6kOA4efLu6h4UjF44Mg+p2GtwGh8AhcAgcAofAIQKHwCFwCBwCh8AhcAgcAofAIQKHwCFwCBwCh8AhcAgcAoe0yF/2mNh9z33//QAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADsklEQVR42u3dsW3cQBAF0OnDfbgQ5U5ViDI34BJchxNHbsaJodQEDrAPEiHdUUtyduYBP1AgCRLxbv9yTxrGp89fRFYTLoHAIXAIHAKHwCFwCBwCh8AhcIjAIXAIHAKHwCFwCBwCh8AhcIjAIXAIHAKHwCFwCByz5OHxaYnrAMeKjOc/v5fwAcfL/Pj564Jj+cDVgGNFBh9wrBfKdZQLHOsy+IBjpVCUCxzvy+CjNY43CkW5tMZxo4zmPkKhvJu25RJk8AHH/9wr4xI44IADDjjggAOOO/L12/dtOJYvhAMOOOCAAw444IADDjjggAMOOOCY/wSs5zkYHHDAAQcccMABBxxwwAEHHHDAUfEErOc5GBxwwAEHHHDAAQcccMABBxxwwFH0BKzhORgccMABBxxwwLElG2a2NJ/iEm5S3LY0xfHw+DRkwVhdQsoPkgs9omV64RjeIz1bJvSIlmmB4xQWhVsm9IiWKYvjrB7p0DKhR7RMNRypeqRqy4Qe0TJFcEzHYuqWCT2iZSbGMWOP1GiZ0CNaZj4cdz1pa95kXkJCj2iZaXCU2XgW2KiGHtEyqXF065FZWib0iJbJiEOPJG+Z0CNaJhEOPTJLy4Qe0TIn49AjM7ZM6BEtcw4OPTJ1y0SHHll+kstLbch/2S/fKtWvth+RKNwj/0zsNIIhj5KdWibq9chrE3vP50iiZPgSMhhHThOHDW85XQkcL1fU218xh00TXD7zlG6F424Tx+O47tkjlbTGsc3EiTgOVtIRxwdNZMBxjJIuOC4bzLE78FQTjC9Kxm5gi+O45aajBo49bnNq4tjVRH4co5SUwnGMiVFndEe+Y75NSQUcl2OAU/66abrxxXcpmRjH8A1mBxx33ebMhyODiQI4blEyDY5UJirheENJdhw5TZTE8VqJmWBwmM8BBxyzTINp9aSVpjg2H5J2ezQkHHDAAQcccMABBxxwwAEHHNOfgzW8UHDAAQcccMABh/dW4Egjo6ePIIOP1jjGTg0p+fDppjh2mifTwUeQwUdHHAeMPKh9ph62n7aovXAcPJirqo+ot8k4ZWRbSR9h+2mLWh9HklHalXwEGXwUx5FtZD0ccMABBxydcVyPJhsy2A+O6XG8PUrkI9Nk4ZgSx4bZtxumycIxE45R8wtvfBwCHNlx7DEg+8blBI6kOA4efLu6h4UjF44Mg+p2GtwGh8AhcAgcAofAIQKHwCFwCBwCh8AhcAgcAofAIQKHwCFwCBwCh8AhcAgcAoe0yF/2mNh9z33//QAAAABJRU5ErkJggg==">
+<style>
+  :root {
+    --bg: #F7F5F0; --navy: #1B365D; --ink: #17233A; --soft: #4A5568;
+    --card: #FFFFFF; --line: #DDD6C8; --coral: #FF8F75; --green: #167A45;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 112.5%; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.45;
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 34rem; margin: 0 auto;
+         padding: calc(1rem + env(safe-area-inset-top)) 1rem calc(3rem + env(safe-area-inset-bottom)); }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--navy);
+               line-height: 1.2; margin: 0; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.35rem; margin: 1.75rem 0 .75rem; }
+  p { margin: .4rem 0; }
+  .muted { color: var(--soft); font-size: .9rem; }
+  .banner { background: #FFF1C9; border: 2px solid #B98A00; border-radius: 12px;
+            padding: .75rem 1rem; margin: .75rem 0; font-weight: 600; }
+  button, .btn { font: inherit; font-weight: 700; min-height: 3.1rem; border-radius: 14px;
+                 border: 2px solid var(--navy); cursor: pointer; touch-action: manipulation; }
+  button:focus-visible, .btn:focus-visible { outline: 4px solid #E0A100; outline-offset: 2px; }
+  .btn { display: flex; align-items: center; justify-content: center; text-align: center;
+         text-decoration: none; padding: .6rem 1rem; width: 100%; }
+  .primary { background: var(--navy); color: #fff; }
+  .whatsapp { background: #fff; color: #0B6B36; border-color: var(--green); }
+
+  .filters { background: var(--card); border: 2px solid var(--line); border-radius: 18px; margin-top: 1rem; }
+  .toggle { width: 100%; background: none; border: 0; color: var(--navy); text-align: left;
+            display: flex; justify-content: space-between; align-items: center; gap: .75rem; padding: .8rem 1rem; }
+  .toggle small { display: block; font-weight: 500; color: var(--soft); font-size: .88rem; }
+  #arrow { white-space: nowrap; }
+  .panel { padding: 0 1rem 1rem; }
+  fieldset { border: 0; padding: 0; margin: 1rem 0 0; min-width: 0; }
+  legend { font-weight: 700; margin-bottom: .4rem; padding: 0; }
+  .choices { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .choices button { flex: 1 1 7rem; background: #fff; color: var(--navy); border-color: var(--line); padding: .4rem .6rem; }
+  .choices button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .pills { flex-wrap: nowrap; overflow-x: auto; padding: 4px 2px 8px; }
+  .pills button { flex: 0 0 auto; border-radius: 999px; padding: .4rem 1.1rem; white-space: nowrap; }
+  .stepper { display: flex; align-items: center; gap: 1rem; }
+  .stepper button { width: 3.6rem; font-size: 1.6rem; background: #fff; color: var(--navy); }
+  .stepper button:disabled { opacity: .35; cursor: default; }
+  .stepper output { font-size: 1.6rem; font-weight: 800; min-width: 2ch; text-align: center; }
+  .panel > .btn { margin-top: 1.25rem; }
+
+  .spotlight { background: var(--navy); color: #fff; border-radius: 22px; overflow: hidden; margin-top: 1.25rem; }
+  .spotlight h2, .spotlight h3 { color: #fff; margin: 0; }
+  .spotlight .body { padding: 1.1rem; }
+  .spotlight .muted { color: #D6DEEB; }
+  .spotlight .btn.primary { background: #fff; color: var(--navy); border-color: #fff; }
+  .kicker { text-transform: uppercase; letter-spacing: .06em; font-size: .85rem; font-weight: 800; color: #FFC3B4; }
+  .spotlight h3 { font-size: 1.9rem; }
+  .card { background: var(--card); border: 2px solid var(--line); border-radius: 18px; margin-bottom: 1rem; overflow: hidden; }
+  .card .body { padding: 1rem; }
+  .card h3 { font-size: 1.4rem; }
+  .head { display: flex; gap: .8rem; align-items: flex-start; }
+  .head img { width: 4.6rem; height: 4.6rem; border-radius: 12px; object-fit: cover; flex: 0 0 auto; }
+  .badge { display: inline-block; background: var(--coral); color: #14213A; font-weight: 800;
+           border-radius: 999px; padding: .2rem .8rem; font-size: .9rem; margin: .5rem 0 0; }
+  .badge.normal { background: #ECE8DF; color: #3D4657; }
+  .price { font-size: 2.1rem; font-weight: 800; margin: .5rem 0 0; line-height: 1.15; }
+  .each { margin: 0; font-weight: 600; }
+  ul.facts { list-style: none; padding: 0; margin: .6rem 0 .9rem; }
+  ul.facts li { margin: .15rem 0; }
+  .card .btn, .spotlight .btn { margin-top: .6rem; }
+
+  .empty { background: var(--card); border: 2px dashed var(--navy); border-radius: 18px; padding: 1.25rem; margin-top: 1.25rem; text-align: center; }
+  .empty .btn { margin-top: .75rem; }
+
+  .chart { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 1rem; }
+  .bars { display: flex; align-items: flex-end; gap: 3px; height: 10rem; margin-top: .75rem; }
+  .bars button { flex: 1 1 0; max-width: 2.5rem; min-width: 0; height: 100%; min-height: 0; border: 0; border-radius: 0;
+                 background: none; padding: 0; display: flex; flex-direction: column; justify-content: flex-end; color: var(--soft); }
+  .bars i { display: block; background: #8FA3C4; border-radius: 5px 5px 0 0; min-height: 4px; }
+  .bars button[aria-pressed="true"] i { background: var(--navy); }
+  .bars span { font-size: .7rem; font-weight: 600; padding-top: .2rem; }
+  .detail { font-weight: 700; min-height: 1.5em; margin-top: .6rem; }
+  footer { margin-top: 2rem; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Europa Hoy ✈️</h1>
+    <p id="greeting">Buscando los precios de hoy…</p>
+    <p class="muted" id="updated"></p>
+  </header>
+  <div class="banner" id="stale" role="alert" hidden></div>
+  <noscript><div class="banner">Para ver los precios necesitás activar JavaScript.</div></noscript>
+
+  <section class="filters" aria-label="Filtros">
+    <button class="toggle" id="toggle" type="button" aria-expanded="false" aria-controls="panel">
+      <span>Mi búsqueda<small id="summary"></small></span><span id="arrow">Cambiar ▾</span>
+    </button>
+    <div class="panel" id="panel" hidden>
+      <fieldset>
+        <legend>Pasajeros</legend>
+        <div class="stepper">
+          <button type="button" id="minus" aria-label="Un pasajero menos">−</button>
+          <output id="passengers" aria-live="polite">2</output>
+          <button type="button" id="plus" aria-label="Un pasajero más">+</button>
+        </div>
+      </fieldset>
+      <fieldset><legend>Aeropuerto</legend><div class="choices" id="f-airport"></div></fieldset>
+      <fieldset><legend>Mes de salida</legend><div class="choices pills" id="f-month"></div></fieldset>
+      <fieldset><legend>Duración</legend><div class="choices" id="f-duration"></div></fieldset>
+      <fieldset><legend>Escalas</legend><div class="choices" id="f-stops"></div></fieldset>
+      <button class="btn primary" type="button" id="apply">Aplicar búsqueda</button>
+    </div>
+  </section>
+
+  <div id="results" aria-live="polite"></div>
+
+  <section id="trend" hidden>
+    <h2>Cómo vienen los precios</h2>
+    <div class="chart">
+      <p id="trend-summary"></p>
+      <div class="bars" id="bars"></div>
+      <p class="detail" id="bar-detail" aria-live="polite"></p>
+      <p class="muted">El vuelo más barato de cada día, por persona. Tocá una barra para ver el detalle.</p>
+    </div>
+  </section>
+
+  <footer class="muted">
+    <p>Precios de Google Flights en dólares, ida y vuelta, para 1 adulto. El total para varias personas es una cuenta estimada.
+       Los precios cambian seguido: confirmalos en Google Flights antes de comprar. Los textos de cada destino los escribe una inteligencia artificial.</p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var STORE = "europaHoy.v1";
+  var DEFAULTS = { passengers: 2, airport: "any", month: "any", duration: "2w", stops: 1 };
+  var OPTIONS = {
+    airport: [["any", "Ambos"], ["EZE", "Solo EZE"], ["AEP", "Solo AEP"]],
+    duration: [["1w", "1 semana"], ["2w", "2 semanas"], ["any", "Cualquiera"]],
+    stops: [[0, "Solo directo"], [1, "Hasta 1 escala"]]
+  };
+  var AIRPORTS = { EZE: "Ezeiza (EZE)", AEP: "Aeroparque (AEP)" };
+  var PAGE = 15;
+
+  var data = null;
+  var applied = load();
+  var draft = copy(applied);
+  var shown = PAGE;
+
+  function $(id) { return document.getElementById(id); }
+  function copy(o) { return JSON.parse(JSON.stringify(o)); }
+  function el(tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function load() {
+    var saved = {};
+    try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) {}
+    var out = copy(DEFAULTS);
+    var p = saved.passengers;
+    if (p === 1 || p === 2 || p === 3 || p === 4) out.passengers = p;
+    ["airport", "duration", "stops"].forEach(function (k) {
+      if (OPTIONS[k].some(function (o) { return o[0] === saved[k]; })) out[k] = saved[k];
+    });
+    if (/^\d{4}-\d{2}$/.test(saved.month) && saved.month >= todayART().slice(0, 7)) out.month = saved.month;
+    return out;
+  }
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(applied)); } catch (e) {} }
+
+  // ---------- formatting ----------
+  function todayART() {
+    return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+  }
+  function money(n) { return "USD " + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+  function fmtDate(iso, opts) {
+    return new Intl.DateTimeFormat("es-AR", Object.assign({ timeZone: "UTC" }, opts))
+      .format(new Date(iso + "T12:00:00Z"));
+  }
+  function day(iso) { return fmtDate(iso, { weekday: "short", day: "numeric", month: "short" }); }
+  function monthLabel(ym) {
+    var s = fmtDate(ym + "-01", { month: "long", year: "numeric" }).replace(" de ", " ");
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+  function stopsLabel(n) { return n === 0 ? "Vuelo directo" : n === 1 ? "1 escala" : n + " escalas"; }
+  function minutes(m) { return m ? Math.floor(m / 60) + " h " + (m % 60) + " min" : ""; }
+  function people(n) { return n === 1 ? "1 persona" : n + " personas"; }
+  function googleUrl(u) { return typeof u === "string" && u.indexOf("https://www.google.com/") === 0 ? u : "https://www.google.com/travel/flights"; }
+
+  // ---------- filters ----------
+  function months() {
+    var now = todayART(), y = +now.slice(0, 4), m = +now.slice(5, 7), list = [];
+    for (var i = 0; i < 6; i++) {
+      list.push(new Date(Date.UTC(y, m - 1 + i, 1)).toISOString().slice(0, 7));
+    }
+    ((data && data.flights) || []).forEach(function (f) {
+      var ym = f.outbound_date.slice(0, 7);
+      if (ym >= now.slice(0, 7) && list.indexOf(ym) < 0) list.push(ym);
+    });
+    if (draft.month !== "any" && list.indexOf(draft.month) < 0) list.push(draft.month);
+    return list.sort();
+  }
+
+  function choiceButtons(box, options, key) {
+    box.textContent = "";
+    options.forEach(function (o) {
+      var b = el("button", "", o[1]);
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(draft[key] === o[0]));
+      b.addEventListener("click", function () {
+        draft[key] = o[0];
+        Array.prototype.forEach.call(box.children, function (c) { c.setAttribute("aria-pressed", String(c === b)); });
+      });
+      box.appendChild(b);
+    });
+  }
+
+  function renderFilters() {
+    $("passengers").textContent = draft.passengers;
+    $("minus").disabled = draft.passengers <= 1;
+    $("plus").disabled = draft.passengers >= 4;
+    choiceButtons($("f-airport"), OPTIONS.airport, "airport");
+    choiceButtons($("f-duration"), OPTIONS.duration, "duration");
+    choiceButtons($("f-stops"), OPTIONS.stops, "stops");
+    choiceButtons($("f-month"), [["any", "Cualquier mes"]].concat(months().map(function (m) { return [m, monthLabel(m)]; })), "month");
+  }
+
+  function renderSummary() {
+    var a = applied;
+    $("summary").textContent = [
+      people(a.passengers),
+      a.airport === "any" ? "EZE o AEP" : "Solo " + a.airport,
+      a.month === "any" ? "Cualquier mes" : monthLabel(a.month),
+      a.duration === "any" ? "1 o 2 semanas" : a.duration === "1w" ? "1 semana" : "2 semanas",
+      a.stops === 0 ? "Solo directo" : "Hasta 1 escala"
+    ].join(" · ");
+  }
+
+  function setOpen(open) {
+    $("panel").hidden = !open;
+    $("toggle").setAttribute("aria-expanded", String(open));
+    $("arrow").textContent = open ? "Cerrar ▴" : "Cambiar ▾";
+  }
+
+  function apply(next) {
+    applied = copy(next);
+    draft = copy(next);
+    shown = PAGE;
+    save();
+    renderFilters();
+    renderSummary();
+    renderResults();
+    setOpen(false);
+  }
+
+  function matches() {
+    var today = todayART();
+    return data.flights.filter(function (f) {
+      return f.outbound_date >= today &&
+        (applied.airport === "any" || f.origin === applied.airport) &&
+        (applied.month === "any" || f.outbound_date.slice(0, 7) === applied.month) &&
+        (applied.duration === "any" || f.duration === applied.duration) &&
+        f.stops <= applied.stops;
+    });
+  }
+
+  // ---------- results ----------
+  function badge(f) {
+    var text = f.badge || "Precio normal";
+    return el("span", text === "Precio normal" ? "badge normal" : "badge", text);
+  }
+
+  function priceBlock(f, box) {
+    var n = applied.passengers;
+    box.appendChild(el("p", "price", money(f.price_usd * n)));
+    box.appendChild(el("p", "each", n > 1
+      ? "total para " + people(n) + " · " + money(f.price_usd) + " por persona"
+      : "por persona, ida y vuelta"));
+  }
+
+  function facts(f) {
+    var list = el("ul", "facts");
+    var nights = Math.round((Date.parse(f.return_date) - Date.parse(f.outbound_date)) / 864e5);
+    [
+      "📅 Ida: " + day(f.outbound_date),
+      "🔙 Vuelta: " + day(f.return_date) + " (" + nights + " noches)",
+      "🛫 Sale de " + (AIRPORTS[f.origin] || f.origin),
+      "🔁 " + stopsLabel(f.stops) + (f.flight_minutes ? " · " + minutes(f.flight_minutes) : ""),
+      f.airline ? "🏷️ " + f.airline : ""
+    ].forEach(function (t) { if (t) list.appendChild(el("li", "", t)); });
+    return list;
+  }
+
+  function actions(f, box) {
+    var n = applied.passengers;
+    var link = googleUrl(f.link);
+    var go = el("a", "btn primary", "Ver en Google Flights");
+    go.href = link; go.target = "_blank"; go.rel = "noopener";
+    var text = "Che, mirá este vuelo a " + f.city + " para " + people(n) + " a " + money(f.price_usd * n) +
+      "! Ida " + day(f.outbound_date) + ", vuelta " + day(f.return_date) + ", desde " + f.origin + ". " + link;
+    var share = el("a", "btn whatsapp", "Compartir por WhatsApp");
+    share.href = "https://wa.me/?text=" + encodeURIComponent(text);
+    share.target = "_blank"; share.rel = "noopener";
+    box.appendChild(go);
+    box.appendChild(share);
+  }
+
+  function image(f, cls) {
+    if (!/^https:\/\//.test(f.thumbnail || "")) return null;
+    var img = el("img", cls);
+    img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+    img.addEventListener("error", function () { img.remove(); });
+    img.src = f.thumbnail;
+    return img;
+  }
+
+  function spotlight(f) {
+    var card = el("article", "spotlight");
+    var body = el("div", "body");
+    body.appendChild(el("div", "kicker", "⭐ Destacado del día"));
+    body.appendChild(el("h3", "", f.city));
+    body.appendChild(el("p", "muted", f.country));
+    body.appendChild(badge(f));
+    priceBlock(f, body);
+    var pitch = (data.pitches || {})[f.id];
+    body.appendChild(el("p", "", pitch ||
+      "Es lo más barato que hay hoy con tu búsqueda: " + stopsLabel(f.stops).toLowerCase() + " hasta " + f.city + "."));
+    body.appendChild(facts(f));
+    actions(f, body);
+    card.appendChild(body);
+    return card;
+  }
+
+  function flightCard(f) {
+    var card = el("article", "card");
+    var body = el("div", "body");
+    var head = el("div", "head");
+    var img = image(f, "");
+    if (img) head.appendChild(img);
+    var title = el("div");
+    title.appendChild(el("h3", "", f.city));
+    title.appendChild(el("p", "muted", f.country));
+    head.appendChild(title);
+    body.appendChild(head);
+    body.appendChild(badge(f));
+    priceBlock(f, body);
+    body.appendChild(facts(f));
+    actions(f, body);
+    card.appendChild(body);
+    return card;
+  }
+
+  function emptyState() {
+    var box = el("div", "empty");
+    var aepDirect = applied.airport === "AEP" && applied.stops === 0;
+    box.appendChild(el("h2", "", "No encontramos vuelos así 😕"));
+    box.appendChild(el("p", "", aepDirect
+      ? "Desde Aeroparque no salen vuelos directos a Europa. Probá desde Ezeiza o aceptá 1 escala."
+      : "Con esta combinación hoy no hay vuelos. Probá con otro mes, otra duración o los dos aeropuertos."));
+    function fix(label, changes) {
+      var b = el("button", "btn primary", label);
+      b.type = "button";
+      b.addEventListener("click", function () { apply(Object.assign(copy(applied), changes)); });
+      box.appendChild(b);
+    }
+    if (aepDirect) {
+      fix("Permitir 1 escala", { stops: 1 });
+      fix("Buscar desde Ezeiza también", { airport: "any" });
+    }
+    fix("Ver todos los vuelos", { airport: "any", month: "any", duration: "any", stops: 1 });
+    return box;
+  }
+
+  function renderResults() {
+    var out = $("results");
+    out.textContent = "";
+    if (!data) return;
+    var list = matches();
+    if (!list.length) { out.appendChild(emptyState()); return; }
+    out.appendChild(spotlight(list[0]));
+    var rest = list.slice(1);
+    if (!rest.length) return;
+    out.appendChild(el("h2", "", rest.length === 1 ? "Otro vuelo" : "Otros " + rest.length + " vuelos"));
+    rest.slice(0, shown).forEach(function (f) { out.appendChild(flightCard(f)); });
+    if (rest.length > shown) {
+      var more = el("button", "btn primary", "Ver más vuelos");
+      more.type = "button";
+      more.addEventListener("click", function () {
+        var y = window.scrollY;
+        shown += PAGE;
+        renderResults();
+        window.scrollTo(0, y);
+      });
+      out.appendChild(more);
+    }
+  }
+
+  function renderHeader() {
+    $("greeting").textContent = data.greeting || "¡Buen día!";
+    var when = new Date(data.updated_at);
+    $("updated").textContent = "Actualizado: " + new Intl.DateTimeFormat("es-AR", {
+      timeZone: "America/Argentina/Buenos_Aires", weekday: "long", day: "numeric",
+      month: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+    }).format(when);
+    var age = (Date.now() - when.getTime()) / 36e5;
+    $("stale").hidden = !(age > 48);
+    if (age > 48) {
+      $("stale").textContent = "⚠️ Ojo: estos precios son de hace " + Math.floor(age / 24) +
+        " días. Confirmalos en Google Flights.";
+    }
+  }
+
+  function renderTrend(history) {
+    var days = ((history && history.days) || []).slice(-14);
+    if (!days.length) return;
+    $("trend").hidden = false;
+    var max = Math.max.apply(null, days.map(function (d) { return d.min_usd; }));
+    var low = days.reduce(function (a, b) { return b.min_usd < a.min_usd ? b : a; });
+    var last = days[days.length - 1];
+    var date = function (d) { return fmtDate(d.date, { day: "numeric", month: "long" }); };
+    $("trend-summary").textContent = "Último: " + money(last.min_usd) + ". Lo más barato en " +
+      (days.length === 1 ? "1 día" : days.length + " días") + ": " + money(low.min_usd) + " (" + date(low) + ").";
+    var bars = $("bars");
+    bars.textContent = "";
+    days.forEach(function (d) {
+      var b = el("button");
+      b.type = "button";
+      b.setAttribute("aria-label", date(d) + ": " + money(d.min_usd));
+      var fill = el("i");
+      fill.style.height = Math.round(d.min_usd / max * 82) + "%";
+      b.appendChild(fill);
+      b.appendChild(el("span", "", String(+d.date.slice(8))));
+      b.addEventListener("click", function () { pick(); });
+      function pick() {
+        Array.prototype.forEach.call(bars.children, function (c) { c.setAttribute("aria-pressed", String(c === b)); });
+        $("bar-detail").textContent = date(d) + ": " + money(d.min_usd) + (d.city ? " a " + d.city : "");
+      }
+      bars.appendChild(b);
+      if (d === last) pick();
+    });
+  }
+
+  // ---------- start ----------
+  $("toggle").addEventListener("click", function () {
+    var open = $("panel").hidden;
+    if (open) { draft = copy(applied); renderFilters(); }
+    setOpen(open);
+  });
+  function step(delta) {
+    draft.passengers = Math.min(4, Math.max(1, draft.passengers + delta));
+    $("passengers").textContent = draft.passengers;
+    $("minus").disabled = draft.passengers <= 1;
+    $("plus").disabled = draft.passengers >= 4;
+  }
+  $("minus").addEventListener("click", function () { step(-1); });
+  $("plus").addEventListener("click", function () { step(1); });
+  $("apply").addEventListener("click", function () { apply(draft); window.scrollTo(0, 0); });
+
+  function getJSON(path) {
+    return fetch(path + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    });
+  }
+
+  function refresh() {
+    getJSON("./deals.json").then(function (d) {
+      if (data && data.updated_at === d.updated_at) { renderHeader(); return; }
+      data = d;
+      renderHeader();
+      renderFilters();
+      renderResults();
+      getJSON("./history.json").then(renderTrend).catch(function () {});
+    }).catch(function () {
+      if (data) return;
+      $("greeting").textContent = "Todavía no pudimos traer los precios.";
+      var box = el("div", "empty");
+      box.appendChild(el("p", "", "Revisá tu conexión y probá de nuevo en un rato."));
+      var b = el("button", "btn primary", "Probar de nuevo");
+      b.type = "button";
+      b.addEventListener("click", refresh);
+      box.appendChild(b);
+      $("results").textContent = "";
+      $("results").appendChild(box);
+    });
+  }
+
+  renderFilters();
+  renderSummary();
+  refresh();
+  // A home-screen app stays open for days: reload the data when he comes back to it.
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) refresh(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+name: Daily flight scan
+
+on:
+  schedule:
+    - cron: "0 11 * * *" # 11:00 UTC = 08:00 in Argentina
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write # to ask Pages to republish after the data commit
+
+concurrency:
+  group: daily-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Fetch deals
+        env:
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python fetch_deals.py
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deals.json history.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "data: daily scan $(TZ=America/Argentina/Buenos_Aires date +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      # A push made with GITHUB_TOKEN does not reliably republish a Pages site.
+      - name: Republish the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
